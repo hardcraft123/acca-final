@@ -41,10 +41,15 @@ import Header from "@/components/ui/Header";
 import Footer from "@/components/ui/Footer";
 import arrow from "../assets/image/arrow.png";
 import right from "../assets/image/right.png";
+import SEO from "@/components/SEO";
 
 const Index = () => {
   return (
     <div className="remove-scrollbar min-h-screen bg-background">
+      <SEO
+        title="ACCA Virtual Skills Platform"
+        description="ACCA virtual skills platform home page"
+      />
       {/* Header  */}
 
       <Header />

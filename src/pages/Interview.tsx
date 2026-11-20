@@ -32,6 +32,7 @@ import kad from "../assets/image/kad.pdf";
 import dla from "../assets/image/dla.pdf";
 import reflect from "../assets/image/reflect.png";
 import { icon } from "@fortawesome/fontawesome-svg-core";
+import SEO from "@/components/SEO";
 
 const Interview = () => {
   const navigate = useNavigate();
@@ -373,240 +374,246 @@ const Interview = () => {
   };
 
   return (
-    <div className="remove-scrollbar min-h-screen bg-background">
-      <Header />
+    <>
+      <SEO
+        title="Interview Prep Series | ACCA"
+        description="Interview preparation Series | ACCA virtual skills"
+      />
+      <div className="remove-scrollbar min-h-screen bg-background">
+        <Header />
 
-      {/* Hero Section */}
-      <section className="relative bg-black text-white overflow-hidden min-h-[200px]">
-        <div className="absolute inset-0">
-          <img
-            src={interviewbanner}
-            alt="Interview Prep Series banner. Close-up of hands over a desk, one writing notes or providing feedback with a pen."
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0"></div>
-        </div>
-        <div className="margin-acca container mx-auto relative z-10 flashcard-banner">
-          <div className="">
-            <h1
-              className=""
-              style={{
-                fontSize: "70px",
-                lineHeight: "60px",
-                color: "#ffff",
-                whiteSpace: "0%",
-                fontWeight: 700,
-              }}
-            >
-              Interview Prep Series<span style={{ color: "#D20024" }}>.</span>
-            </h1>
+        {/* Hero Section */}
+        <section className="relative bg-black text-white overflow-hidden min-h-[200px]">
+          <div className="absolute inset-0">
+            <img
+              src={interviewbanner}
+              alt="Interview Prep Series banner. Close-up of hands over a desk, one writing notes or providing feedback with a pen."
+              className="w-full h-full object-cover"
+            />
+            <div className="absolute inset-0"></div>
+          </div>
+          <div className="margin-acca container mx-auto relative z-10 flashcard-banner">
+            <div className="">
+              <h1
+                className=""
+                style={{
+                  fontSize: "70px",
+                  lineHeight: "60px",
+                  color: "#ffff",
+                  whiteSpace: "0%",
+                  fontWeight: 700,
+                }}
+              >
+                Interview Prep Series<span style={{ color: "#D20024" }}>.</span>
+              </h1>
+            </div>
+          </div>
+        </section>
+
+        {/* Sidebar Mobile*/}
+        <div className="inter-breadcrumbs">
+          <div className="w-screen max-w-none col-span-2 space-y-0 sidebar-mobile display-side relative left-1/2 -translate-x-1/2 sm:static sm:w-full sm:max-w-full">
+            <a href="" className="cursor-pointer block navigation">
+              <a href="/">
+                <span> Home /</span>
+              </a>{" "}
+              <a href="#">
+                <span style={{ fontWeight: "600" }}>Interview Prep Series</span>
+              </a>
+            </a>
           </div>
         </div>
-      </section>
 
-      {/* Sidebar Mobile*/}
-      <div className="inter-breadcrumbs">
-        <div className="w-screen max-w-none col-span-2 space-y-0 sidebar-mobile display-side relative left-1/2 -translate-x-1/2 sm:static sm:w-full sm:max-w-full">
-          <a href="" className="cursor-pointer block navigation">
-            <a href="/">
-              <span> Home /</span>
-            </a>{" "}
-            <a href="#">
-              <span style={{ fontWeight: "600" }}>Interview Prep Series</span>
-            </a>
-          </a>
-        </div>
-      </div>
+        {/* Main Content of the page */}
+        <section className="pt-10 pb-6 interview-page">
+          <div className="custom-container">
+            <div className="grid grid-cols-12 gap-6 max-w-7xl mx-auto mobile-flex">
+              {/* Sidebar Desktop for Interview Page */}
+              <div className="col-span-2 w-[11rem] sidebar-desktop border-r border-gray-300 max-md:hidden md:block">
+                {/* Back to Home */}
+                <a href="/" className="block">
+                  <div className="cursor-pointer back-to-home group">
+                    <img
+                      src={backtohome}
+                      alt="Back arrow"
+                      className="arrow inline-block align-middle mr-1 transition-transform duration-300 ease-in-out group-hover:-translate-x-2"
+                      style={{ width: "22px", height: "16px" }}
+                    />
+                    <span style={{ fontSize: "16px", fontWeight: "500" }}>
+                      Back to
+                    </span>
+                    <br />
+                    <span
+                      className="home-align"
+                      style={{ fontSize: "22px", fontWeight: "500" }}
+                    >
+                      Home
+                    </span>
+                  </div>
+                </a>
 
-      {/* Main Content of the page */}
-      <section className="pt-10 pb-6 interview-page">
-        <div className="custom-container">
-          <div className="grid grid-cols-12 gap-6 max-w-7xl mx-auto mobile-flex">
-            {/* Sidebar Desktop for Interview Page */}
-            <div className="col-span-2 w-[11rem] sidebar-desktop border-r border-gray-300 max-md:hidden md:block">
-              {/* Back to Home */}
-              <a href="/" className="block">
-                <div className="cursor-pointer back-to-home group">
-                  <img
-                    src={backtohome}
-                    alt="Back arrow"
-                    className="arrow inline-block align-middle mr-1 transition-transform duration-300 ease-in-out group-hover:-translate-x-2"
-                    style={{ width: "22px", height: "16px" }}
-                  />
-                  <span style={{ fontSize: "16px", fontWeight: "500" }}>
-                    Back to
-                  </span>
-                  <br />
-                  <span
-                    className="home-align"
-                    style={{ fontSize: "22px", fontWeight: "500" }}
-                  >
-                    Home
-                  </span>
-                </div>
-              </a>
-
-              {/* Navigation Items */}
-              <nav aria-label="Main navigation">
-                <ul className="overflow-hidden list-none p-0 m-0">
-                  {/* Interview Prep Series - Top Level (Active on this page) */}
-                  <li
-                    className={`border-t border-b border-gray-300 border-l-0 bg-white hover:bg-gray-50 ${
-                      currentRoute === "/interview-prep-series"
-                        ? "mr-[-1px]"
-                        : ""
-                    }`}
-                  >
-                    <div
-                      className={
+                {/* Navigation Items */}
+                <nav aria-label="Main navigation">
+                  <ul className="overflow-hidden list-none p-0 m-0">
+                    {/* Interview Prep Series - Top Level (Active on this page) */}
+                    <li
+                      className={`border-t border-b border-gray-300 border-l-0 bg-white hover:bg-gray-50 ${
                         currentRoute === "/interview-prep-series"
-                          ? ""
-                          : "border-r-4 border-r-gray-400"
-                      }
+                          ? "mr-[-1px]"
+                          : ""
+                      }`}
                     >
-                      <a
-                        href="/interview-prep-series"
-                        className={`
-                          flex items-center px-3 py-2
-                          min-h-[32px]
-                          w-full
-                          text-[13px] leading-4 ml-2
-                          ${
-                            currentRoute === "/interview-prep-series"
-                              ? "text-black font-semibold"
-                              : "text-gray-500 font-normal hover:text-gray-700"
-                          }
-                        `}
+                      <div
+                        className={
+                          currentRoute === "/interview-prep-series"
+                            ? ""
+                            : "border-r-4 border-r-gray-400"
+                        }
                       >
-                        Interview Prep Series
-                      </a>
-                    </div>
-                  </li>
-
-                  {/* ACCA Flashcards - Top Level */}
-                  <li
-                    className={`border-b border-gray-300 border-l-0 bg-white hover:bg-gray-50 ${
-                      currentRoute === "/acca-flashcards" ? "mr-[-1px]" : ""
-                    }`}
-                  >
-                    <div
-                      className={
-                        currentRoute === "/acca-flashcards"
-                          ? ""
-                          : "border-r-4 border-r-gray-400"
-                      }
-                    >
-                      <a
-                        href="/acca-flashcards"
-                        className={`
-                          flex items-center px-3 py-2
-                          min-h-[32px]
-                          w-full
-                          text-[13px] leading-4 ml-2
-                          ${
-                            currentRoute === "/acca-flashcards"
-                              ? "text-black font-medium"
-                              : "text-gray-500 font-normal hover:text-gray-700"
-                          }
-                        `}
-                      >
-                        ACCA Flashcards
-                      </a>
-                    </div>
-                  </li>
-                </ul>
-              </nav>
-            </div>
-
-            {/* Interview Prep Series */}
-            <div className="col-span-10 space-y-6 interview-prep">
-              <h2 className="h2-fonts mb-2 mt-0">
-                Ace your interviews with clear, practical guidance.
-              </h2>
-              <p className="mb-0 main-p" style={{ marginBottom: "35px" }}>
-                Interviews can be your gateway to success, but only when you're
-                well prepared. ACCA's Interview Prep Series equips you with the
-                tools to approach every stage of the process with clarity,
-                confidence, and professionalism. Whether you're entering the
-                workforce or ready to take your next step, this series supports
-                you in building skills that stand out.
-              </p>
-
-              {/* Video Grid */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 row-gaps">
-                {videos.map((video, index) => (
-                  <div key={index} className="flex flex-col">
-                    <div className="flex items-center justify-center overflow-hidden relative">
-                      <div className="relative w-full h-full cursor-pointer">
-                        <img
-                          src={video.img}
-                          alt={video.alt}
-                          className="w-full h-full object-cover"
-                        />
-                        <div
-                          className="absolute inset-0"
-                          style={{ backgroundColor: "rgba(0, 0, 0, 0.45)" }}
-                          aria-hidden="true"
-                        ></div>
-                        <button
-                          onClick={() => handlePlayVideo(video)}
-                          aria-label={video.iconLabel}
-                          className="absolute inset-0 flex items-center justify-center"
+                        <a
+                          href="/interview-prep-series"
+                          className={`
+                            flex items-center px-3 py-2
+                            min-h-[32px]
+                            w-full
+                            text-[13px] leading-4 ml-2
+                            ${
+                              currentRoute === "/interview-prep-series"
+                                ? "text-black font-semibold"
+                                : "text-gray-500 font-normal hover:text-gray-700"
+                            }
+                          `}
                         >
-                          <div className="w-auto h-auto flex items-center justify-center hover:scale-110 transition-transform">
-                            <img
-                              src={videoicon}
-                              alt=""
-                              aria-hidden="true"
-                              className="videoicon"
-                            />
-                          </div>
-                        </button>
+                          Interview Prep Series
+                        </a>
+                      </div>
+                    </li>
+
+                    {/* ACCA Flashcards - Top Level */}
+                    <li
+                      className={`border-b border-gray-300 border-l-0 bg-white hover:bg-gray-50 ${
+                        currentRoute === "/acca-flashcards" ? "mr-[-1px]" : ""
+                      }`}
+                    >
+                      <div
+                        className={
+                          currentRoute === "/acca-flashcards"
+                            ? ""
+                            : "border-r-4 border-r-gray-400"
+                        }
+                      >
+                        <a
+                          href="/acca-flashcards"
+                          className={`
+                            flex items-center px-3 py-2
+                            min-h-[32px]
+                            w-full
+                            text-[13px] leading-4 ml-2
+                            ${
+                              currentRoute === "/acca-flashcards"
+                                ? "text-black font-medium"
+                                : "text-gray-500 font-normal hover:text-gray-700"
+                            }
+                          `}
+                        >
+                          ACCA Flashcards
+                        </a>
+                      </div>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+
+              {/* Interview Prep Series */}
+              <div className="col-span-10 space-y-6 interview-prep">
+                <h2 className="h2-fonts mb-2 mt-0">
+                  Ace your interviews with clear, practical guidance.
+                </h2>
+                <p className="mb-0 main-p" style={{ marginBottom: "35px" }}>
+                  Interviews can be your gateway to success, but only when you're
+                  well prepared. ACCA's Interview Prep Series equips you with the
+                  tools to approach every stage of the process with clarity,
+                  confidence, and professionalism. Whether you're entering the
+                  workforce or ready to take your next step, this series supports
+                  you in building skills that stand out.
+                </p>
+
+                {/* Video Grid */}
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 row-gaps">
+                  {videos.map((video, index) => (
+                    <div key={index} className="flex flex-col">
+                      <div className="flex items-center justify-center overflow-hidden relative">
+                        <div className="relative w-full h-full cursor-pointer">
+                          <img
+                            src={video.img}
+                            alt={video.alt}
+                            className="w-full h-full object-cover"
+                          />
+                          <div
+                            className="absolute inset-0"
+                            style={{ backgroundColor: "rgba(0, 0, 0, 0.45)" }}
+                            aria-hidden="true"
+                          ></div>
+                          <button
+                            onClick={() => handlePlayVideo(video)}
+                            aria-label={video.iconLabel}
+                            className="absolute inset-0 flex items-center justify-center"
+                          >
+                            <div className="w-auto h-auto flex items-center justify-center hover:scale-110 transition-transform">
+                              <img
+                                src={videoicon}
+                                alt=""
+                                aria-hidden="true"
+                                className="videoicon"
+                              />
+                            </div>
+                          </button>
+                        </div>
+                      </div>
+                      <h3 className="mt-4">{video.title}</h3>
+                      <p className="mt-2 text-gray-600 text-sm">{video.desc}</p>
+                      <div className="mt-2 text-gray-700 text-sm addiinfo">
+                        {video.additionalInfo}
                       </div>
                     </div>
-                    <h3 className="mt-4">{video.title}</h3>
-                    <p className="mt-2 text-gray-600 text-sm">{video.desc}</p>
-                    <div className="mt-2 text-gray-700 text-sm addiinfo">
-                      {video.additionalInfo}
-                    </div>
-                  </div>
-                ))}
+                  ))}
+                </div>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* Video Modal */}
-      <Dialog open={isVideoModalOpen} onOpenChange={setIsVideoModalOpen}>
-        <DialogContent className="max-w-none w-screen h-screen p-0 bg-color">
-          <DialogClose asChild>
-            <button
-              className="absolute top-4 right-4 z-50 text-white hover:text-gray-300 transition-colors videocross"
-              onClick={closeVideoModal}
-            >
-              <X size={32} />
-            </button>
-          </DialogClose>
-          <div className="w-full h-full flex items-center justify-center">
-            <div className="w-full max-w-6xl aspect-video">
-              {currentVideoUrl && (
-                <iframe
-                  src={currentVideoUrl}
-                  className="w-full h-full"
-                  frameBorder="0"
-                  allow="autoplay; fullscreen; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                  title="Interview Prep Video"
-                />
-              )}
+        {/* Video Modal */}
+        <Dialog open={isVideoModalOpen} onOpenChange={setIsVideoModalOpen}>
+          <DialogContent className="max-w-none w-screen h-screen p-0 bg-color">
+            <DialogClose asChild>
+              <button
+                className="absolute top-4 right-4 z-50 text-white hover:text-gray-300 transition-colors videocross"
+                onClick={closeVideoModal}
+              >
+                <X size={32} />
+              </button>
+            </DialogClose>
+            <div className="w-full h-full flex items-center justify-center">
+              <div className="w-full max-w-6xl aspect-video">
+                {currentVideoUrl && (
+                  <iframe
+                    src={currentVideoUrl}
+                    className="w-full h-full"
+                    frameBorder="0"
+                    allow="autoplay; fullscreen; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                    title="Interview Prep Video"
+                  />
+                )}
+              </div>
             </div>
-          </div>
-        </DialogContent>
-      </Dialog>
+          </DialogContent>
+        </Dialog>
 
-      <Footer />
-    </div>
+        <Footer />
+      </div>
+    </>
   );
 };
 

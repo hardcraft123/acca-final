@@ -52,6 +52,7 @@ import iwhere2 from "../assets/image/iwhere2.png";
 import ihow1 from "../assets/image/ihow1.png";
 import ihow2 from "../assets/image/ihow2.png";
 import backtohome from "../assets/image/backtohome.png";
+import SEO from "@/components/SEO";
 
 const Innovative = () => {
   const [activeTab, setActiveTab] = useState("what");
@@ -476,6 +477,10 @@ const Innovative = () => {
         }
       `}</style>
 
+      <SEO
+        title="Innovative Tech | ACCA Flashcards"
+        description="Innovative Tech | ACCA Flashcards"
+      />
       <Header />
 
       {/* Pink Box Animation - **MODIFIED: Only show if came from flashcard** */}
@@ -892,6 +897,7 @@ const Innovative = () => {
                               ? "/sustainable-business"
                               : "/future-skills"
                           }
+                          aria-label={theme.title}
                           className="cursor-pointer block"
                         >
                           <div className="relative">

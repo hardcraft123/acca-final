@@ -8,6 +8,7 @@ import { useNavigate, useLocation } from "react-router-dom";
 import Header from "@/components/ui/Header";
 import Footer from "@/components/ui/Footer";
 import backtohome from "../assets/image/backtohome.png";
+import SEO from "@/components/SEO";
 
 const Flashcards = () => {
   const navigate = useNavigate();
@@ -29,6 +30,10 @@ const Flashcards = () => {
 
   return (
     <div className="remove-scrollbar min-h-screen bg-background">
+      <SEO
+        title="ACCA Flashcards | ACCA"
+        description="ACCA virtual skills flashcards page"
+      />
       <Header />
 
       {/* Hero Section */}

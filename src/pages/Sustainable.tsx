@@ -50,6 +50,7 @@ import where000 from "../assets/image/where000.png";
 import who0 from "../assets/image/who0.png";
 import how0 from "../assets/image/how0.png";
 import how00 from "../assets/image/how00.png";
+import SEO from "@/components/SEO";
 
 const Sustainable = () => {
   const [activeTab, setActiveTab] = useState("what");
@@ -461,6 +462,10 @@ const Sustainable = () => {
         }
       `}</style>
 
+      <SEO
+        title="Sustainable Business | ACCA Flashcards"
+        description="Sustainable Business | ACCA Flashcards"
+      />
       <Header />
 
       {/* Pink Box Animation - **MODIFIED: Only show if came from flashcard** */}
@@ -874,6 +879,7 @@ const Sustainable = () => {
                               ? "/innovative-tech"
                               : "/future-skills"
                           }
+                          aria-label={theme.title}
                           className="cursor-pointer block"
                         >
                           <div className="relative">

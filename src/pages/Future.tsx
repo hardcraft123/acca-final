@@ -55,6 +55,7 @@ import fhow1 from "../assets/image/fhow1.png";
 import fhow2 from "../assets/image/fhow2.png";
 import backtohome from "../assets/image/backtohome.png";
 import { icon } from "@fortawesome/fontawesome-svg-core";
+import SEO from "@/components/SEO";
 
 const future = () => {
   const [activeTab, setActiveTab] = useState("what");
@@ -464,6 +465,10 @@ const future = () => {
         }
       `}</style>
 
+      <SEO
+        title="What Are the Key Qualities of a Finance Leader? | ACCA Future Skills"
+        description="What Are the Key Qualities of a Finance Leader? | ACCA Future Skills"
+      />
       <Header />
 
       {/* Pink Box Animation - **MODIFIED: Only show if came from flashcard** */}
@@ -873,6 +878,7 @@ const future = () => {
                               ? "/sustainable-business"
                               : "/innovative-tech"
                           }
+                          aria-label={theme.title}
                           className="cursor-pointer block"
                         >
                           <div className="relative">
