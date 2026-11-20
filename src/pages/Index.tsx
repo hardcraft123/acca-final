@@ -248,7 +248,7 @@ const Index = () => {
           {/* Divider line */}
           <div className="bg-[#ffffff] h-[2px] w-[64px] max-[425px]:w-[64px] mb-12"></div>
 
-          <ol className="grid md:grid-cols-5 [@media(max-width:425px)]:grid-cols-2 gap-0 max-w-8xl mx-auto key-skills relative">
+          <ol className="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-5 gap-0 max-w-8xl mx-auto key-skills relative">
             <li className="text-center">
               <p className="mb-6 list-text">
                 Optimised<br></br> interview readiness
@@ -358,12 +358,7 @@ const Index = () => {
       <section className="bg-black py-12 careers">
         <div className="container mx-auto px-4 flex items-center justify-between">
           <p
-            className="text-white career-text"
-            style={{
-              fontSize: "56px",
-              fontWeight: 500,
-              lineHeight: "64px",
-            }}
+            className="text-white career-text font-[500] text-[20px] sm:text-[30px] md:text-[36px] lg:text-[56px] leading-[26px] sm:leading-[40px] md:leading-[44px] lg:leading-[64px]"
           >
             Connect your learning to real opportunities with ACCA Careers
           </p>
@@ -375,7 +370,7 @@ const Index = () => {
             className="flex w-full sm:w-auto border border-white text-white rounded-sm overflow-hidden"
           >
             <span
-              className="px-4 py-2 text-[20px] flex-grow"
+              className="px-4 py-2 text-[14px] md:text-[20px] flex-grow"
               style={{ color: "#fff" }}
             >
               Find your next role
