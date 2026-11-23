@@ -525,7 +525,7 @@ const Interview = () => {
               </div>
 
               {/* Interview Prep Series */}
-              <div className="col-span-10 space-y-6 interview-prep">
+              <div className="col-span-10 max-[768px]:col-start-2 space-y-6 interview-prep">
                 <h2 className="h2-fonts mb-2 mt-0">
                   Ace your interviews with clear, practical guidance.
                 </h2>

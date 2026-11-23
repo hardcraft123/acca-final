@@ -76,10 +76,10 @@ const Flashcards = () => {
 
       {/* Main Content of the page */}
       <section className="pt-10 pb-6 flashcard-page">
-        <div className="custom-container">
-          <div className="grid grid-cols-12 gap-6 max-w-7xl mx-auto mobile-flex">
+        <div className="custom-container md:px-4 xl:px-0">
+          <div className="grid grid-cols-12 md:grid-cols-[11rem_minmax(0,1fr)_minmax(0,1fr)] xl:grid-cols-12 gap-6 max-w-7xl justify-center mx-auto mobile-flex">
             {/* Sidebar Desktop for Flashcards Page */}
-            <div className="col-span-2 w-[11rem] sidebar-desktop border-r border-gray-300 max-md:hidden md:block">
+            <div className="md:col-span-1 xl:col-span-2 w-[11rem] sidebar-desktop border-r border-gray-300 max-md:hidden md:block">
               {/* Back to Home */}
               <a href="/" className="block">
                 <div className="cursor-pointer back-to-home group">
@@ -185,7 +185,7 @@ const Flashcards = () => {
             </div>
 
             {/* Themes List */}
-            <div className="col-span-5 space-y-6">
+            <div className="col-span-5 md:col-span-1 xl:col-span-5 min-w-0 max-[767px]:col-start-2 space-y-6">
               <h2 className="h2-fonts mb-8 mt-4">Themes</h2>
 
               {/* Divider line */}
@@ -213,7 +213,7 @@ const Flashcards = () => {
                   <img
                     src={sustainable}
                     alt="Sustainable business: Text over a large glass building surrounded by lush green ivy."
-                    className="absolute inset-0 w-full h-full object-cover"
+                    className="absolute inset-0 w-full h-full object-cover md:!w-[80%] xl:!w-[60%]"
                   />
                 </div>
 
@@ -226,7 +226,7 @@ const Flashcards = () => {
                   aria-label="Open Innovative Tech Module"
                   onKeyDown={(e) => {
                     if (e.key === "Enter" || e.key === " ") {
-                      navigate("/sustainable-business", {
+                      navigate("/innovative-tech", {
                         state: { fromFlashcard: true },
                       });
                     }
@@ -238,7 +238,7 @@ const Flashcards = () => {
                   <img
                     src={innovative}
                     alt="Innovative tech: Text over a close-up of a 3D printer at work in a lab."
-                    className="absolute inset-0 w-full h-full object-cover"
+                    className="absolute inset-0 w-full h-full object-cover md:!w-[80%] xl:!w-[60%]"
                   />
                 </div>
 
@@ -251,7 +251,7 @@ const Flashcards = () => {
                   aria-label="Open Future Skills Module"
                   onKeyDown={(e) => {
                     if (e.key === "Enter" || e.key === " ") {
-                      navigate("/sustainable-business", {
+                      navigate("/future-skills", {
                         state: { fromFlashcard: true },
                       });
                     }
@@ -261,7 +261,7 @@ const Flashcards = () => {
                   <img
                     src={future}
                     alt="Future skills: Text over a person using a smartphone with blurred city lights in the background"
-                    className="absolute inset-0 w-full h-full object-cover"
+                    className="absolute inset-0 w-full h-full object-cover md:!w-[80%] xl:!w-[60%]"
                   />
                 </div>
               </div>
@@ -288,7 +288,7 @@ const Flashcards = () => {
                     <img
                       src={sustainable}
                       alt="Sustainable business: Text over a large glass building surrounded by lush green ivy."
-                      className="absolute inset-0 w-full h-full object-cover"
+                      className="absolute inset-0 w-full h-full object-cover md:!w-full xl:!w-[60%]"
                     />
                   </a>
                 </div>
@@ -313,7 +313,7 @@ const Flashcards = () => {
                     <img
                       src={innovative}
                       alt="Innovative tech: Text over a close-up of a 3D printer at work in a lab."
-                      className="absolute inset-0 w-full h-full object-cover"
+                      className="absolute inset-0 w-full h-full object-cover md:!w-full xl:!w-[60%]"
                     />
                   </a>
                 </div>
@@ -334,7 +334,7 @@ const Flashcards = () => {
                     <img
                       src={future}
                       alt="Future skills: Text over a person using a smartphone with blurred city lights  in the background."
-                      className="absolute inset-0 w-full h-full object-cover"
+                      className="absolute inset-0 w-full h-full object-cover md:!w-full xl:!w-[60%]"
                     />
                   </a>
                 </div>
@@ -342,9 +342,9 @@ const Flashcards = () => {
             </div>
 
             {/* Right Column */}
-            <div className="col-span-5 flex flex-col items-center justify-center space-y-8 max-[425px]:space-y-0 right-column mobile-right">
+            <div className="col-span-5 md:col-span-1 xl:col-span-5 max-[767px]:col-start-7 flex flex-col md:flex-row xl:flex-col items-center justify-center md:gap-3 xl:gap-0 space-y-8 md:space-y-0 xl:space-y-8 max-[425px]:space-y-0 right-column mobile-right min-w-0">
               {/* Simple Arrow */}
-              <div className="arrow-style">
+              <div className="arrow-style md:!static md:!mt-0 md:shrink-0 xl:!absolute xl:!mt-[80px]">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="40"
@@ -363,7 +363,7 @@ const Flashcards = () => {
 
               <div className="flex items-center justify-center">
                 <div
-                  className="drop-box text-center"
+                  className="drop-box text-center md:!px-6 md:!py-10 md:!mt-0 xl:!px-[70px] xl:!py-[60px] xl:!mt-10"
                   onDragOver={(e) => e.preventDefault()}
                   onDrop={handleDrop}
                 >
@@ -371,7 +371,7 @@ const Flashcards = () => {
                   <span className="side right"></span>
                   <span className="side left"></span>
 
-                  <p className="text-[#C80000]">
+                  <p className="text-[#C80000] md:!text-[18px] xl:!text-[22px]">
                     Drag a module here
                     <br /> to learn more
                   </p>

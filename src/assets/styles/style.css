@@ -497,11 +497,9 @@ h3.h3-fonts {
 @media only screen and (max-width:425px) {
     
 
-.readi-desk {
-    display: none;
-}
-
-
+    .readi-desk {
+        display: none;
+    }
 
     h3.h3-fonts {
         font-size: 24px;
@@ -708,7 +706,6 @@ img.w-full.h-full.object-cover.ips-image {
     }
 }
 
-
 @media only screen and (max-width:425px) {
     .flashcard-page .mobile-flex {
         display: flex !important;
@@ -730,13 +727,13 @@ img.w-full.h-full.object-cover.ips-image {
     }
 
     .relative.overflow-hidden.h-32.cursor-pointer {
-    height: 11rem;
-    margin-top: 30px;
-}
+        height: 11rem;
+        margin-top: 30px;
+    }
 
-.space-y-4.mobile-cards {
-    margin-top: 30px !important;
-}
+    .space-y-4.mobile-cards {
+        margin-top: 30px !important;
+    }
 }
 
 
@@ -745,10 +742,10 @@ img.w-full.h-full.object-cover.ips-image {
 
 @media only screen and (max-width:425px) {
     .sustainable-banner h1 {
-    font-size: 32px !important;
-    font-weight: 800 !important;
-    line-height: 40px !important;
-}
+        font-size: 32px !important;
+        font-weight: 800 !important;
+        line-height: 40px !important;
+    }
 
     .mobile-flex {
         width: 90%;
@@ -1060,51 +1057,51 @@ a.cursor-pointer.block.img-class {
 
 @media only screen and (min-width:425px) {
     .grid.md\:grid-cols-5.\[\@media\(max-width\:425px\)\]\:grid-cols-2.gap-0.max-w-8xl.mx-auto.key-skills.relative {
-    margin-left: -2.2rem;
-}
-    .mobile-cards {
-    display: none;
-}
+        margin-left: -2.2rem;
+    }
+        .mobile-cards {
+        display: none;
+    }
 
-.display-side {
-    display: none !important;
-}
+    .display-side {
+        display: none !important;
+    }
 }
 
 @media only screen and (max-width:425px) {
     
-.desktop-cards {
-    display: none;
-}
+    .desktop-cards {
+        display: none;
+    }
 
-.col-span-5.flex.flex-col.items-center.justify-center.space-y-8.max-\[425px\]\:space-y-0.right-column.mobile-right {
-    display: none;
-}
+    .col-span-5.flex.flex-col.items-center.justify-center.space-y-8.max-\[425px\]\:space-y-0.right-column.mobile-right {
+        display: none;
+    }
 
-.margin-acca p {
-    font-size: 16px !important;
-    line-height: 24px !important;
-}
+    .margin-acca p {
+        font-size: 16px !important;
+        line-height: 24px !important;
+    }
 
-.sidebar-desktop {
-    display: none;
-}
+    .sidebar-desktop {
+        display: none;
+    }
 
-.icon1 {
-    right: -273px !important;
-}
+    .icon1 {
+        right: -273px !important;
+    }
 
-.top-full {
-    top: 81%;
-}
+    .top-full {
+        top: 81%;
+    }
 
-.icon2 {
-    right: -10px !important;
-}
+    .icon2 {
+        right: -10px !important;
+    }
 
-.icon3 {
-    right: -185px !important;
-}
+    .icon3 {
+        right: -185px !important;
+    }
 
     .careers a {
         display: flex;
@@ -1113,25 +1110,25 @@ a.cursor-pointer.block.img-class {
     }
 
     section.pt-10.pb-6.flashcard-page {
-    padding-top: 0px !important;
-}
+        padding-top: 0px !important;
+    }
 
-.font-bold {
-    font-weight: 700;
-}
+    .font-bold {
+        font-weight: 700;
+    }
 
-    p.tabs-para {
-    line-height: 24px !important;
-    margin-top: 20px !important;
-}
+        p.tabs-para {
+        line-height: 24px !important;
+        margin-top: 20px !important;
+    }
 
-    img.width {
-    width: 14px !important;
-}
+        img.width {
+        width: 14px !important;
+    }
 
-.navigation span {
-    color: #fff;
-}
+    .navigation span {
+        color: #fff;
+    }
 
 
 }
@@ -1170,8 +1167,8 @@ img.width {
 
 @media screen and (min-width:900px) and (max-width:1367px) {
     .icon2 {
-    right: -40px!important;
-}
+        right: -40px!important;
+    }
 }
 
 
@@ -1356,38 +1353,38 @@ span {
 
 @media only screen and (max-width:425px) {
     .interview-prep p {
-    font-size: 16px;
-    line-height: 24px;
-}
+        font-size: 16px;
+        line-height: 24px;
+    }
 
-.interview-page h2.h2-fonts {
-    width: 100%;
+    .interview-page h2.h2-fonts {
+        width: 100%;
+        
+    }
+
+    .interview-prep p {
+        width: 100%;
+    }
+
+    .grid.grid-cols-1.md\:grid-cols-2.gap-6.row-gaps {
+        row-gap: 30px;
     
-}
+    }
+    .interview-prep p {
+        font-weight: 400;
+        font-size: 14px !important;
+        line-height: 20px !important;
+        color: #1E1E1E !important;
+        margin-top: 0px;
+    }
 
-.interview-prep p {
-    width: 100%;
-}
-
-.grid.grid-cols-1.md\:grid-cols-2.gap-6.row-gaps {
-    row-gap: 30px;
-   
-}
-.interview-prep p {
-    font-weight: 400;
-    font-size: 14px !important;
-    line-height: 20px !important;
-    color: #1E1E1E !important;
-    margin-top: 0px;
-}
-
-.inter-breadcrumbs .col-span-2.space-y-0.sidebar-mobile.display-side {
-    padding: 7px 0px;
-    background-color: #1E1E1E;
-    color: #D7D7D7;
-    padding-left: 1.5rem;
-    margin-bottom: 0em;
-}
+    .inter-breadcrumbs .col-span-2.space-y-0.sidebar-mobile.display-side {
+        padding: 7px 0px;
+        background-color: #1E1E1E;
+        color: #D7D7D7;
+        padding-left: 1.5rem;
+        margin-bottom: 0em;
+    }
 }
 
 
@@ -1538,22 +1535,39 @@ span {
 
 @media screen and (min-width:1800px) and (max-width:2100px) {
     .arrow-style {
-    color: #c80000;
-    position: absolute;
-    left: 1000px;
-    margin-top: 80px;
-}
+        color: #c80000;
+        position: absolute;
+        left: 1000px;
+        margin-top: 80px;
+    }
 }
 
 @media screen and (min-width:2400px) and (max-width:2600px) {
    .arrow-style {
-    color: #c80000;
-    position: absolute;
-    left: 1310px;
-    margin-top: 80px;
-}
+        color: #c80000;
+        position: absolute;
+        left: 1310px;
+        margin-top: 80px;
+    }
 }
 
+@media (min-width: 769px) and (max-width: 1200px) {
+    .arrow-style {
+        position: absolute;
+        left: 620px;
+    }
+}
+
+@media (min-width: 425px) and (max-width: 768px) {
+    .arrow-style {
+        position: absolute;
+        left: 310px;
+    }
+
+    .mobile-padding {
+        padding: 0 16px 0 16px;
+    }
+}
 
 @media (max-width: 480px) {
 p {
@@ -1602,34 +1616,42 @@ p {
     color: #1E1E1E !important;
 }
 
+@media (min-width: 425px) and (max-width: 768px) {
+    .interview-prep h2.h2-fonts {
+        font-size: 36px;
+        font-weight: 700;
+        line-height: 48px !important;
+    }
+}
+
 @media only screen and (max-width:425px) {
     .interview-prep h2.h2-fonts {
-    font-size: 24px;
-    font-weight: 700;
-    line-height: 30px !important;
-}
-.interview-page .grid.grid-cols-12.gap-6.max-w-7xl.mx-auto.mobile-flex {
-    display: flex;
-}
-.interview-prep p.main-p {
-    font-weight: 400;
-    font-size: 16px !important;
-    line-height: 24px !important;
-    color: #1E1E1E !important;
-}
-.interview-prep h3 {
-    font-size: 20px !important;
-    line-height: 26px;
-    font-weight: 700;
-    margin-top: 0.4em;
-    margin-bottom: 0.3em;
-}
-.interview-prep p {
-    font-weight: 400;
-    font-size: 14px !important;
-    line-height: 20px !important;
-    color: #1E1E1E !important;
-}
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 30px !important;
+    }
+    .interview-page .grid.grid-cols-12.gap-6.max-w-7xl.mx-auto.mobile-flex {
+        display: flex;
+    }
+    .interview-prep p.main-p {
+        font-weight: 400;
+        font-size: 16px !important;
+        line-height: 24px !important;
+        color: #1E1E1E !important;
+    }
+    .interview-prep h3 {
+        font-size: 20px !important;
+        line-height: 26px;
+        font-weight: 700;
+        margin-top: 0.4em;
+        margin-bottom: 0.3em;
+    }
+    .interview-prep p {
+        font-weight: 400;
+        font-size: 14px !important;
+        line-height: 20px !important;
+        color: #1E1E1E !important;
+    }
 }
 
 

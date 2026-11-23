@@ -505,14 +505,14 @@ const Sustainable = () => {
 
       {/* Main Content of the page */}
       <section className="pt-0 sm:pt-10 pb-6">
-        <div className="custom-container">
+        <div className="custom-container md:px-4 xl:px-0">
           <div
-            className={`md:grid md:grid-cols-12 gap-6 max-w-7xl mx-auto mobile-flex transition-all duration-500 ${
+            className={`md:grid md:grid-cols-[11rem_minmax(0,1fr)] xl:grid-cols-12 gap-6 max-w-7xl mx-auto mobile-flex transition-all duration-500 ${
               showContent ? "content-fade-in opacity-100" : "opacity-0"
             }`}
           >
             {/* Sidebar Desktop for Sustainable Page */}
-            <div className="col-span-2 w-[11rem] sidebar-desktop border-r border-gray-300 max-md:hidden md:block">
+            <div className="xl:col-span-2 w-[11rem] sidebar-desktop border-r border-gray-300 max-md:hidden md:block">
               {/* Back to Home */}
               <a href="/" className="block">
                 <div className="cursor-pointer back-to-home group">
@@ -664,14 +664,14 @@ const Sustainable = () => {
             </div>
 
             {/* Themes List */}
-            <div className="col-span-10 space-y-6">
+            <div className="xl:col-span-10 min-w-0 space-y-6 mobile-padding">
               {/* Tabs Navigation */}
-              <div className="flex flex-wrap max-[425px]:flex gap-6 mb-8 mt-4 margin-this">
+              <div className="flex flex-wrap max-[425px]:flex gap-6 md:gap-3 xl:gap-6 mb-8 mt-4 margin-this">
                 {tabs.map((tab) => (
                   <button
                     key={tab.id}
                     onClick={() => setActiveTab(tab.id)}
-                    className={`tab-gap button-style flex items-center px-6 py-3 transition-colors duration-200 ${
+                    className={`tab-gap button-style flex items-center px-6 md:px-3 xl:px-6 py-3 md:text-[17px] xl:text-[22px] transition-colors duration-200 ${
                       activeTab === tab.id
                         ? " font-bold"
                         : "border-color text-gray-500 hover:text-gray-700 hover:border-gray-300"
@@ -685,7 +685,7 @@ const Sustainable = () => {
               </div>
 
               {/* Tab Content */}
-              <div className="grid md:grid-cols-[65%_35%] gap-6 max-w-7xl mx-auto mobile-gap">
+              <div className="grid md:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:grid-cols-[minmax(0,65fr)_minmax(0,35fr)] gap-6 max-[425px]:!gap-10 max-w-7xl mx-auto mobile-gap">
                 {/* Left Content */}
                 <div className="space-y-6">
                   <h2 className="h2-fonts h2-tabs">
@@ -868,7 +868,7 @@ const Sustainable = () => {
                 {/* Divider line */}
                 <div className="bg-[#CF001B] h-[2px] w-[60px] mb-4"></div>
 
-                <div className="grid grid-cols-[65%_35%] gap-6 max-w-7xl mx-auto">
+                <div className="grid grid-cols-[minmax(0,65fr)_minmax(0,35fr)] gap-6 max-w-7xl mx-auto">
                   {/* Left 65% Column (Images) */}
                   <div className="flex gap-6 justify-start">
                     {themes.map((theme) => (
