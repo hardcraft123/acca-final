@@ -31,6 +31,7 @@ import car from "../assets/image/car.pdf";
 import kad from "../assets/image/kad.pdf";
 import dla from "../assets/image/dla.pdf";
 import reflect from "../assets/image/reflect.png";
+import right from "../assets/image/right.png";
 import { icon } from "@fortawesome/fontawesome-svg-core";
 import SEO from "@/components/SEO";
 
@@ -580,6 +581,34 @@ const Interview = () => {
                 </div>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* ACCA Careers Section */}
+        <section className="bg-black py-12 careers">
+          <div className="container mx-auto px-4 flex items-center justify-between">
+            <p
+              className="text-white career-text font-[500] text-[20px] sm:text-[30px] md:text-[36px] lg:text-[56px] leading-[26px] sm:leading-[40px] md:leading-[44px] lg:leading-[64px]"
+            >
+              Ready to put your interview skills to the test?
+            </p>
+
+            <a
+              href="https://interviewer.ai/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex w-full sm:w-auto border border-white text-white rounded-sm overflow-hidden"
+            >
+              <span
+                className="px-4 py-2 text-[14px] md:text-[20px] flex-grow"
+                style={{ color: "#fff" }}
+              >
+                Try Interviewer.AI
+              </span>
+              <span className="px-4 border-l border-white flex items-center justify-center flex-shrink-0">
+                <img src={right} alt="" className="w-6 h-6" />
+              </span>
+            </a>
           </div>
         </section>
 
