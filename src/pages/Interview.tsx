@@ -594,7 +594,7 @@ const Interview = () => {
             </p>
 
             <a
-              href="https://interviewer.ai/"
+              href="https://careers.interviewer.ai/ai-powered-interview-practice-for-acca?utm_source=email&utm_medium=email&utm_campaign=e%20_digest_nov_26aff&utm_content=30%20nov"
               target="_blank"
               rel="noopener noreferrer"
               className="flex w-full sm:w-auto border border-white text-white rounded-sm overflow-hidden"
