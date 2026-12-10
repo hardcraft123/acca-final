@@ -644,6 +644,40 @@ const future = () => {
                       ))}
                     </ul>
                   </li>
+
+                  {/* Professional Impact Series - Top Level */}
+                  <li
+                    className={`border-t border-b border-gray-300 border-l-0 bg-white hover:bg-gray-50 ${
+                      currentRoute === "/professional-impact-series"
+                        ? "mr-[-1px]"
+                        : ""
+                    }`}
+                  >
+                    <div
+                      className={
+                        currentRoute === "/professional-impact-series"
+                          ? ""
+                          : "border-r-4 border-r-gray-400"
+                      }
+                    >
+                      <a
+                        href="/professional-impact-series"
+                        className={`
+                          flex items-center px-3 py-2
+                          min-h-[32px]
+                          w-full
+                          text-[13px] leading-4 ml-2
+                          ${
+                            currentRoute === "/professional-impact-series"
+                              ? "text-black font-semibold"
+                              : "text-gray-500 font-normal hover:text-gray-700"
+                          }
+                        `}
+                      >
+                        Professional Impact Series
+                      </a>
+                    </div>
+                  </li>
                 </ul>
               </nav>
             </div>
