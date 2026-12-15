@@ -591,10 +591,26 @@ const ProfessionalImpact = () => {
       id: "module-2",
       tabLabel: "Series 2",
       title: "How everyday communication shapes career ",
-      desc:
-        "Communication is not just about sounding good. It is about making decisions faster, building trust and getting work done right the first time. " +
-        "In this series, we explore how everyday communication shapes your career. We give you the tools to make small shifts in how you handle updates, emails, presentations and feedback. " +
-        "Build your workplace skills with ACCA skills.accaglobal.com",
+      desc: (
+        <>
+          {"Communication is not just about sounding good. It is about making decisions faster, building trust and getting work done right the first time."}
+          <br/>
+          <br/>
+          {"In this series, we explore how everyday communication shapes your career. We give you the tools to make small shifts in how you handle updates, emails, presentations and feedback."}
+          <br/>
+          <br/>
+          {"Build your workplace skills with ACCA "}
+          <a
+            href="https://skills.accaglobal.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline"
+            style={{ color: "#c80000" }}
+          >
+            skills.accaglobal.com
+          </a>
+        </>
+      ),
       videos: module2Videos,
     },
     {
@@ -602,9 +618,23 @@ const ProfessionalImpact = () => {
       tabLabel: "Series 3",
       title:
         "Building trust: responsibility, inclusion and professional conduct at the workplace",
-      desc:
-        "In this series, we explore trust, responsibility, inclusion and professional conduct. Rather than treating these as abstract ideas, we focus on the everyday choices you make in meetings, messages and mistakes. We give you the insights to navigate these moments with confidence, helping you build lasting relationships and drive your career forward. " +
-        "Build your workplace skills with ACCA skills.accaglobal.com",
+        desc: (
+          <>
+            {"In this series, we explore trust, responsibility, inclusion and professional conduct. Rather than treating these as abstract ideas, we focus on the everyday choices you make in meetings, messages and mistakes. We give you the insights to navigate these moments with confidence, helping you build lasting relationships and drive your career forward."}
+            <br/>
+            <br/>
+            {"Build your workplace skills with ACCA "}
+            <a
+              href="https://skills.accaglobal.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline"
+              style={{ color: "#c80000" }}
+            >
+              skills.accaglobal.com
+            </a>
+          </>
+        ),
       videos: module3Videos,
     },
   ];
@@ -850,8 +880,8 @@ const ProfessionalImpact = () => {
                         onClick={() => setActiveModule(i)}
                         className="bg-transparent border-0 p-0 cursor-pointer text-[20px] md:text-[26px] leading-[1.3]"
                         style={{
-                          color: isActive ? "#c80000" : "#000",
-                          fontWeight: isActive ? 600 : 400,
+                          color: isActive ? "#000" : "#6B7280",
+                          fontWeight: isActive ? 700 : 500,
                           paddingBottom: "4px",
                           borderBottom: isActive
                             ? "4px solid #d1d1d1"
