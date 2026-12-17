@@ -665,8 +665,8 @@ const ProfessionalImpact = () => {
   return (
     <>
       <SEO
-        title="Professional Impact Series | ACCA"
-        description="Professional Impact Series | ACCA virtual skills"
+        title="Workplace Skills Series | ACCA"
+        description="Workplace Skills Series | ACCA virtual skills"
       />
       <div className="remove-scrollbar min-h-screen bg-background">
         <Header />
@@ -693,7 +693,7 @@ const ProfessionalImpact = () => {
                   fontWeight: 700,
                 }}
               >
-                Professional Impact Series
+                Workplace Skills Series
                 <span style={{ color: "#D20024" }}>.</span>
               </h1>
             </div>
@@ -708,7 +708,7 @@ const ProfessionalImpact = () => {
                 <span> Home /</span>
               </a>{" "}
               <a href="#">
-                <span style={{ fontWeight: "600" }}>Professional Impact Series</span>
+                <span style={{ fontWeight: "600" }}>Workplace Skills Series</span>
               </a>
             </a>
           </div>
@@ -811,36 +811,36 @@ const ProfessionalImpact = () => {
                       </div>
                     </li>
 
-                    {/* Professional Impact Series - Top Level (Active on this page) */}
+                    {/* Workplace Skills Series - Top Level (Active on this page) */}
                     <li
                       className={`border-t border-b border-gray-300 border-l-0 bg-white hover:bg-gray-50 ${
-                        currentRoute === "/professional-impact-series"
+                        currentRoute === "/workplace-skills-series"
                           ? "mr-[-1px]"
                           : ""
                       }`}
                     >
                       <div
                         className={
-                          currentRoute === "/professional-impact-series"
+                          currentRoute === "/workplace-skills-series"
                             ? ""
                             : "border-r-4 border-r-gray-400"
                         }
                       >
                         <a
-                          href="/professional-impact-series"
+                          href="/workplace-skills-series"
                           className={`
                             flex items-center px-3 py-2
                             min-h-[32px]
                             w-full
                             text-[13px] leading-4 ml-2
                             ${
-                              currentRoute === "/professional-impact-series"
+                              currentRoute === "/workplace-skills-series"
                                 ? "text-black font-semibold"
                                 : "text-gray-500 font-normal hover:text-gray-700"
                             }
                           `}
                         >
-                          Professional Impact Series
+                          Workplace Skills Series
                         </a>
                       </div>
                     </li>
@@ -848,7 +848,7 @@ const ProfessionalImpact = () => {
                 </nav>
               </div>
 
-              {/* Interview Prep Series */}
+              {/* Workplace Skills Series */}
               <div className="col-span-10 max-[768px]:col-start-2 space-y-6 interview-prep">
                 <h2 className="h2-fonts mb-2 mt-0">
                   Get ready for the workplace.
