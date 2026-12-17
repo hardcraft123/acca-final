@@ -41,7 +41,7 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/acca-flashcards" element={<Flashcards />} /> {/* ✅ Flashcards route */}
           <Route path="/interview-prep-series" element={<Interview />} /> {/* ✅ Interview route */}
-          <Route path="/professional-impact-series" element={<ProfessionalImpact />} />
+          <Route path="/workplace-skills-series" element={<ProfessionalImpact />} />
           <Route path="/sustainable-business" element={<Sustainable />} />
           <Route path="/innovative-tech" element={<Innovative />} />
           <Route path="/future-skills" element={<Future />} />
