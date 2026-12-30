@@ -15,6 +15,7 @@ import CookieConsent from './components/ui/CookieConsent';
 import './assets/styles/style.css';
 import { useLayoutEffect } from "react";
 import WorkplaceSkills from "./pages/WorkplaceSkills";
+import FutureAdvance from "./pages/FutureAdvance";
  
 const queryClient = new QueryClient();
 
@@ -45,6 +46,7 @@ const App = () => (
           <Route path="/sustainable-business" element={<Sustainable />} />
           <Route path="/innovative-tech" element={<Innovative />} />
           <Route path="/future-skills" element={<Future />} />
+          <Route path="/future-skills/advance" element={<FutureAdvance />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

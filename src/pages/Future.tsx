@@ -665,6 +665,35 @@ const future = () => {
 
             {/* Themes List */}
             <div className="xl:col-span-10 min-w-0 space-y-6 mobile-padding">
+              {/* Level Tabs (Beginner / Advance) */}
+              <div
+                role="tablist"
+                aria-label="Level"
+                className="flex gap-6 mt-4"
+              >
+                {[
+                  { path: "/future-skills", label: "Beginner" },
+                  { path: "/future-skills/advance", label: "Advance" },
+                ].map((level) => {
+                  const isActive = currentRoute === level.path;
+                  return (
+                    <a
+                      key={level.path}
+                      href={level.path}
+                      role="tab"
+                      aria-selected={isActive}
+                      className={`pb-1 text-[15px] border-b-[3px] transition-colors duration-200 text-black ${
+                        isActive
+                          ? "border-[#ccc]"
+                          : "border-transparent"
+                      }`}
+                    >
+                      {level.label}
+                    </a>
+                  );
+                })}
+              </div>
+
               {/* Tabs Navigation */}
               <div className="flex flex-wrap max-[425px]:flex gap-6 md:gap-3 xl:gap-6 mb-8 mt-4 margin-this">
                 {tabs.map((tab) => (

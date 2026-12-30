@@ -121,7 +121,7 @@ const WorkplaceSkills = () => {
       ),
       urls: {
         india: "https://www.youtube.com/embed/XveX3TZU-R0?si=m83rQXmL5acRB4d0",
-        global: "https://youtu.be/XveX3TZU-R0",
+        global: "https://www.youtube.com/embed/XveX3TZU-R0?si=m83rQXmL5acRB4d0",
         china: "",
       },
     },
