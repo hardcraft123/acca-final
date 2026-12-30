@@ -5,12 +5,15 @@ import { FiSearch, FiMapPin, FiSettings } from "react-icons/fi";
 import Header from "@/components/ui/Header";
 import Footer from "@/components/ui/Footer";
 import SEO from "@/components/SEO";
+import FutureAdvanceVisual from "@/components/future-advance/FutureAdvanceVisual";
+import VideoSection from "@/components/future-advance/VideoSection";
 import futureskillsbanner from "../assets/image/futureskillsbanner.png";
 import theme3 from "../assets/image/theme3.png";
 import theme1 from "../assets/image/theme1.png";
 import bulb from "../assets/image/bulb.png";
 import person from "../assets/image/person.png";
 import backtohome from "../assets/image/backtohome.png";
+import FutureAdvanceTab1 from "../assets/icons/FutureAdvanceTab1.svg";
 
 const levels = [
   { path: "/future-skills", label: "Beginner" },
@@ -95,7 +98,8 @@ const futureCareerPath = [
 const tabs = [
   {
     id: "Future of AI in finance",
-    icon: <FiSearch className="text-red-500" />,
+    // icon: <FiSearch className="text-red-500" />,
+    icon: <img src={FutureAdvanceTab1} width={17} height={22}/>,
     title: "What are the drivers of future careers ?",
     description:
       "By 2035, how we work, when we work, where we work, and the nature of the work itself will all change. Technological advances, climate change, and demographic shifts are reshaping roles and careers.",
@@ -107,7 +111,7 @@ const tabs = [
         src={bulb}
         alt=""
         className="object-contain why-buttons"
-        style={{ width: "10px" }}
+        style={{ width: "12px" }}
       />
     ),
     title: "Why do professionals need to prioritise AI skills now ?",
@@ -265,7 +269,8 @@ const FutureAdvance = () => {
   const activeContent = tabs.find((tab) => tab.id === activeTab);
 
   return (
-    <div className="remove-scrollbar min-h-screen bg-background">
+    // overflow: clip (not hidden) so the pinned tab visual can use position: sticky
+    <div className="remove-scrollbar min-h-screen bg-background" style={{ overflow: "clip" }}>
       <style>{`
         @keyframes pinkBoxCenterExpand {
           0% {
@@ -513,6 +518,9 @@ const FutureAdvance = () => {
                 </div>
               )}
 
+              {/* Tab Visual */}
+              <FutureAdvanceVisual activeTab={activeTab} />
+
               {/* Links */}
               <div className="flex gap-5">
                 <div className="flex items-center">
@@ -578,6 +586,10 @@ const FutureAdvance = () => {
                   </span>
                 </div>
               </div>
+
+              {/* Video */}
+              {/* TODO: pass src (and optional poster) once the video is available */}
+              <VideoSection title="Sustainable Business: An Overview" />
 
               {/* Related Themes */}
               <div className="mt-12 theme-css">
