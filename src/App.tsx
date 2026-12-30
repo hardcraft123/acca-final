@@ -14,7 +14,7 @@ import NotFound from "./pages/NotFound";
 import CookieConsent from './components/ui/CookieConsent';
 import './assets/styles/style.css';
 import { useLayoutEffect } from "react";
-import ProfessionalImpact from "./pages/ProfessionalImpact";
+import WorkplaceSkills from "./pages/WorkplaceSkills";
  
 const queryClient = new QueryClient();
 
@@ -41,7 +41,7 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/acca-flashcards" element={<Flashcards />} /> {/* ✅ Flashcards route */}
           <Route path="/interview-prep-series" element={<Interview />} /> {/* ✅ Interview route */}
-          <Route path="/workplace-skills-series" element={<ProfessionalImpact />} />
+          <Route path="/workplace-skills-series" element={<WorkplaceSkills />} />
           <Route path="/sustainable-business" element={<Sustainable />} />
           <Route path="/innovative-tech" element={<Innovative />} />
           <Route path="/future-skills" element={<Future />} />
