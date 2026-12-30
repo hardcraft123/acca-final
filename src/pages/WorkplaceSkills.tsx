@@ -43,7 +43,7 @@ interface ModuleItem {
   videos: VideoItem[];
 }
 
-const ProfessionalImpact = () => {
+const WorkplaceSkills = () => {
   const navigate = useNavigate();
   const [activeModule, setActiveModule] = useState(0);
   const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
@@ -162,7 +162,10 @@ const ProfessionalImpact = () => {
         "A4 framework in action: collaborating across different viewpoints | ACCA workplace skills series",
       desc: (
         <>
-          {"Workplace conversations often get stuck when priorities clash. In this demonstration, we put the A4 framework to the test, showing how two colleagues navigate a challenging discussion about a client update."}
+          {"Workplace conversations often get stuck when priorities clash."}
+          <br />
+          <br />
+          {"In this demonstration, we put the A4 framework to the test, showing how two colleagues navigate a challenging discussion about a client update."}
           <br />
           <br />
           {"Build your workplace skills with ACCA "}
@@ -191,7 +194,13 @@ const ProfessionalImpact = () => {
       title: "Learning across generations | ACCA workplace skills series",
       desc: (
         <>
-          {"We often assume that workplace learning flows in one direction. In reality, real growth happens when we stay curious and open to each other. In this fireside chat, two finance professionals reflect on what they learned from one another – from simplifying complex client reports to navigating month-end stress with a fresh mindset."}
+          {"We often assume that workplace learning flows in one direction."}
+          <br />
+          <br />
+          {"In reality, real growth happens when we stay curious and open to each other."}
+          <br />
+          <br />
+          {"In this video, two finance professionals reflect on what they learned from one another – from simplifying complex client reports to navigating month-end stress with a fresh mindset."}
           <br />
           <br />
           {"Build your workplace skills with ACCA "}
@@ -233,7 +242,10 @@ const ProfessionalImpact = () => {
         "The ASK model: how to communicate for impact and clear decisions - Part 1 | ACCA workplace skills series",
       desc: (
         <>
-          {"In this video, we explore three practical ways to improve how you share updates, write emails and run meetings. You will learn how to identify your audience, adjust your message and choose the right medium using the ASK model. Whether you are speaking to a manager, a peer or a client, we give you the tools to ensure your communication leads to clear decisions and actions."}
+          {"Explore practical ways to improve how you share updates, write emails and run meetings."}
+          <br />
+          <br />
+          {"Learn how to identify your audience, adjust your message and choose the right medium using the ASK model."}
           <br />
           <br />
           {"Build your workplace skills with ACCA "}
@@ -260,11 +272,10 @@ const ProfessionalImpact = () => {
       id: "m2-video2",
       img: image6,
       title:
-        "The ASK model: how to communicate for impact and clear decisions - Part 2 | ACCA workplace skills series" +
-        "ACCA workplace skills series",
+        "The ASK model: how to communicate for impact and clear decisions - Part 2 | ACCA workplace skills series",
       desc: (
         <>
-          {"In this video we share a simple structure (WWW framework) that you can use across updates, emails, meetings, and presentations to stay clear."}
+          {"In this video, we share a simple structure (WWW framework) that you can use across updates, emails, meetings and presentations to stay clear."}
           <br />
           <br />
           {"Build your workplace skills with ACCA "}
@@ -294,7 +305,10 @@ const ProfessionalImpact = () => {
         "Team talk - stories of clear communication | ACCA workplace skills series",
       desc: (
         <>
-          {"When we communicate with purpose and care, even small actions can make a meaningful impact. In this video, five finance professionals from around the world share real-life moments where clear communication changed the outcome of their work."}
+          {"When we communicate with purpose and care, even small actions can make a meaningful impact."}
+          <br />
+          <br />
+          {"In this video, five finance professionals from around the world share real-life moments where clear communication changed the outcome of their work."}
           <br />
           <br />
           {"Build your workplace skills with ACCA "}
@@ -324,7 +338,13 @@ const ProfessionalImpact = () => {
         "How to give and receive feedback effectively | ACCA workplace skills series",
       desc: (
         <>
-          {"In this video, we explore practical ways to master the two-way skill of feedback. You will learn how to use the A.I.D. (Action, Impact, Desired outcome) framework to deliver specific, actionable guidance that focuses on behaviour rather than judgement. We also show you how to actively receive feedback using a simple 'listen, confirm and act' routine, keeping conversations useful even when they are unstructured."}
+          {"In this video, we explore practical ways to master the two-way skill of feedback."}
+          <br />
+          <br />
+          {"You will learn how to use the AID (Action, Impact, Desired outcome) framework to deliver specific, actionable guidance that focuses on behaviour rather than judgement."}
+          <br />
+          <br />
+          {"We also show you how to actively receive feedback using a simple 'listen, confirm and act' routine, keeping conversations useful even when they are unstructured."}
           <br />
           <br />
           {"Build your workplace skills with ACCA "}
@@ -357,7 +377,7 @@ const ProfessionalImpact = () => {
           {"While accountants and finance professionals are trained to analyse data and trends, real growth happens when we pause to ask 'why'."}
           <br />
           <br />
-          {"Discover how to challenge assumptions, actively listen and embrace diverse viewpoints to reach stronger solutions. We"}
+          {"Discover how to challenge assumptions, actively listen and embrace diverse viewpoints to reach stronger solutions."}
           <br />
           <br />
           {"In this video, we give you the insights to master the 'ask, listen, build' approach, helping you make smarter decisions and build a healthier work culture."}
@@ -394,7 +414,10 @@ const ProfessionalImpact = () => {
         "Confidential means confidential: protecting trust in small moments | ACCA workplace skills series",
       desc: (
         <>
-          {"Confidentiality does not just break in big, obvious moments. Most of the time, it slips through ordinary conversations, quick replies, or when our guard is down."}
+          {"Confidentiality does not just break in big, obvious moments."}
+          <br />
+          <br />
+          {"Most of the time, it slips through ordinary conversations, quick replies, or when our guard is down."}
           <br />
           <br />
           {"Watch how protecting work-in-progress, internal materials, and client details safeguards trust and professional integrity."}
@@ -430,10 +453,13 @@ const ProfessionalImpact = () => {
         "The missed handover: protecting reputation and team trust | ACCA workplace skills series",
       desc: (
         <>
-          {"Problems grow fastest in the gaps. When someone goes quiet or leaves without a proper handover, the team is left guessing, pressure spreads, and reputation takes a hit."}
+          {"Problems grow fastest in the gaps."}
           <br />
           <br />
-          {"Watch how professional conduct and clear communication change the outcome when timelines are tight or transitions happen. Discover why reliability matters and how proactive transparency protects your professional community."}
+          {"When someone goes quiet or leaves without a proper handover, the team is left guessing, pressure spreads, and reputation takes a hit."}
+          <br />
+          <br />
+          {"Watch how professional conduct and clear communication change the outcome when timelines are tight or transitions happen."}
           <br />
           <br />
           {"Build your workplace skills with ACCA "}
@@ -463,15 +489,18 @@ const ProfessionalImpact = () => {
         "The mistake moment: course correction and keeping trust intact | ACCA workplace skills series",
       desc: (
         <>
-          {"Mistakes happen, but what you do next matters the most. When errors occur, naming them early, correcting them clearly, and changing the habit stops confusion from spreading."}
+          {"Mistakes happen, but what you do next matters the most."}
           <br />
           <br />
-          {"Watch how proactive transparency and ownership protect your professional reputation and keep trust intact."}
+          {"When errors occur, naming them early, correcting them clearly and changing the habit stops confusion from spreading."}
           <br />
           <br />
-          {"Discover how to handle setbacks with confidence and stay a reliable professional."}
+          {"Watch how transparency and ownership protect your professional reputation and keep trust intact."}
           <br />
           <br />
+          {/* {"Discover how to handle setbacks with confidence and stay a reliable professional."}
+          <br />
+          <br /> */}
           {"Build your workplace skills with ACCA "}
           <a
             href="https://skills.accaglobal.com"
@@ -499,10 +528,10 @@ const ProfessionalImpact = () => {
         "Belonging and inclusion at work: shaping a respectful culture at work | ACCA workplace skills series",
       desc: (
         <>
-          {"Belonging is an essential part of professional conduct. It shapes how people contribute, collaborate, and grow."}
+          {"Belonging is an essential part of professional conduct. It shapes how people contribute, collaborate and grow."}
           <br />
           <br />
-          {"Watch how everyday moments—from how team members are welcomed and heard to how credit is shared and context is given—decide whether a workplace feels fair, respectful, and worth staying in. Discover how small, intentional actions build trust and inclusion across the team."}
+          {"Watch how everyday moments - from how team members are welcomed and heard to how credit is shared and context is given - decide whether a workplace feels fair and respectful."}
           <br />
           <br />
           {"Build your workplace skills with ACCA "}
@@ -535,7 +564,10 @@ const ProfessionalImpact = () => {
           {"The quieter moments at work are often the ones that matter most."}
           <br />
           <br />
-          {"Watch this conversation on the everyday choices that shape professional trust, discretion, and long-term reputation. From handling sensitive information with care to maintaining commitment and building genuine connections, discover what true professionalism looks like behind the scenes."}
+          {"Watch this conversation on the everyday choices that shape professional trust, discretion and long-term reputation."}
+          <br />
+          <br />
+          {"From handling sensitive information with care to maintaining commitment and building genuine connections, discover what true professionalism looks like behind the scenes."}
           <br />
           <br />
           {"Build your workplace skills with ACCA "}
@@ -567,7 +599,7 @@ const ProfessionalImpact = () => {
       title: "Cross generational collaboration in the workplace ",
       desc: (
         <>
-          {"How we work together shapes what we deliver. In this workplace skills series, finance and accounts professionals from across career stages share practical insights on cross-generational collaboration, challenging everyday assumptions, and balancing speed with judgement."}
+          {"How we work together shapes what we deliver. In this episode of Finance Forward, four finance professionals share insights on cross-generational collaboration. Learn to challenge assumptions, balance speed with judgement and build trust for impactful outcomes."}
           <br/>
           <br/>
           {"Watch how understanding diverse perspectives and applying the A4 (ask, align, and activate) framework help teams navigate complex discussions, build trust, and stay adaptable for what comes next."}
@@ -1004,4 +1036,4 @@ const ProfessionalImpact = () => {
   );
 };
 
-export default ProfessionalImpact;
+export default WorkplaceSkills;
