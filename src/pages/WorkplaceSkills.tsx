@@ -677,27 +677,27 @@ const WorkplaceSkills = () => {
                     {/* Workplace Skills Series - Top Level (Active on this page) */}
                     <li
                       className={`border-t border-b border-gray-300 border-l-0 bg-white hover:bg-gray-50 ${
-                        currentRoute === "/workplace-skills-series"
+                        currentRoute === "/workplace-skills-series-v2"
                           ? "mr-[-1px]"
                           : ""
                       }`}
                     >
                       <div
                         className={
-                          currentRoute === "/workplace-skills-series"
+                          currentRoute === "/workplace-skills-series-v2"
                             ? ""
                             : "border-r-4 border-r-gray-400"
                         }
                       >
                         <a
-                          href="/workplace-skills-series"
+                          href="/workplace-skills-series-v2"
                           className={`
                             flex items-center px-3 py-2
                             min-h-[32px]
                             w-full
                             text-[13px] leading-4 ml-2
                             ${
-                              currentRoute === "/workplace-skills-series"
+                              currentRoute === "/workplace-skills-series-v2"
                                 ? "text-black font-semibold"
                                 : "text-gray-500 font-normal hover:text-gray-700"
                             }
