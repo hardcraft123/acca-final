@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import type { ReactNode } from "react";
+import usePinnedScrollReveal from "./usePinnedScrollReveal";
 import {
   Briefcase,
   MessagesSquare,
@@ -32,89 +33,16 @@ const RING_CIRCUMFERENCE = 2 * Math.PI * RING_RADIUS;
 const SCROLL_PER_DRIVER = 0.3;
 
 const DriversOfFutureCareers = () => {
-  const wrapperRef = useRef<HTMLDivElement | null>(null);
-  const containerRef = useRef<HTMLDivElement | null>(null);
-  const [visibleCount, setVisibleCount] = useState(0);
-  const [pin, setPin] = useState<{
-    top: number;
-    scrollDistance: number;
-    visualHeight: number;
-  } | null>(null);
-
   // Pin the visual at the center of the screen, and let page scroll reveal
   // one driver at a time until the circle is complete, then release it.
-  useEffect(() => {
-    const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
-    if (prefersReducedMotion) {
-      setVisibleCount(drivers.length);
-      return;
-    }
-
-    let frame = 0;
-    let pinTop = 0;
-    let scrollDistance = 0;
-
-    const measure = () => {
-      const visual = containerRef.current;
-      if (!visual) return;
-      const viewportHeight = window.innerHeight;
-      pinTop = (viewportHeight - visual.offsetHeight) / 2;
-      scrollDistance = viewportHeight * SCROLL_PER_DRIVER * drivers.length;
-      setPin({ top: pinTop, scrollDistance, visualHeight: visual.offsetHeight });
-    };
-
-    const update = () => {
-      frame = 0;
-      const wrapper = wrapperRef.current;
-      if (!wrapper || !scrollDistance) return;
-      // 0 when the visual reaches the center, 1 at the end of the pinned scroll
-      const progress =
-        (pinTop - wrapper.getBoundingClientRect().top) / scrollDistance;
-      const count =
-        progress < 0 ? 0 : Math.floor(progress * drivers.length) + 1;
-      setVisibleCount(Math.min(count, drivers.length));
-    };
-
-    const onScroll = () => {
-      if (!frame) frame = requestAnimationFrame(update);
-    };
-    const onResize = () => {
-      measure();
-      onScroll();
-    };
-
-    measure();
-    update();
-    const resizeObserver = new ResizeObserver(onResize);
-    if (containerRef.current) resizeObserver.observe(containerRef.current);
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onResize);
-    return () => {
-      resizeObserver.disconnect();
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onResize);
-      if (frame) cancelAnimationFrame(frame);
-    };
-  }, []);
+  const { containerRef, visibleCount, wrapperProps, stickyProps } =
+    usePinnedScrollReveal(drivers.length, SCROLL_PER_DRIVER);
 
   const ringProgress = visibleCount / drivers.length;
 
   return (
-    // Extra height gives the page room to scroll while the visual stays pinned
-    <div
-      ref={wrapperRef}
-      style={
-        pin
-          ? { height: pin.visualHeight + pin.scrollDistance }
-          : undefined
-      }
-    >
-    <div
-      className={pin ? "sticky" : undefined}
-      style={pin ? { top: pin.top } : undefined}
-    >
+    <div {...wrapperProps}>
+    <div {...stickyProps}>
     <div
       ref={containerRef}
       role="img"
