@@ -83,25 +83,10 @@ const WorkplaceSkills = () => {
       id: "video1",
       img: image1,
       title:
-        "'Cross-generational collaboration in the workplace' | ACCA workplace skills series ",
+        "Cross-generational collaboration in the workplace",
       desc: (
         <>
-          {"How we work together shapes what we deliver. In this episode of Finance Forward, four finance professionals from different career stages share practical insights on cross-generational collaboration. Discover how to challenge everyday assumptions, balance speed with judgement, and build the trust needed to drive impactful outcomes."}
-          <br />
-          <br />
-          {"Whether you are an early-career professional seeking guidance or a veteran adviser creating space for new ideas, understanding diverse perspectives keeps your organisation adaptable and ready for what comes next."}
-          <br />
-          <br />
-          {"Build your workplace skills with ACCA "}
-          <a
-            href="https://skills.accaglobal.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline"
-            style={{ color: "#c80000" }}
-          >
-            skills.accaglobal.com
-          </a>
+          {"How we work together shapes what we deliver. In this episode of Finance Forward, four finance professionals share insights on cross-generational collaboration. Learn to challenge assumptions, balance speed with judgement and build trust for impactful outcomes."}
         </>
       ),
       alt: "Man in a white shirt speaking about creating an impactful CV",
@@ -129,11 +114,11 @@ const WorkplaceSkills = () => {
       id: "video2",
       img: image2,
       title:
-        "How to solve workplace alignment issues | ACCA workplace skills series ",
+        "How to solve workplace alignment issues",
       desc: (
         <>
           {"Most collaboration challenges happen when people look at the same problem from different angles. In this video, we introduce the A4 framework – a practical tool to help you acknowledge, ask, align, and activate your way to better workplace conversations."}
-          <br />
+          {/* <br />
           <br />
           {"Build your workplace skills with ACCA "}
           <a
@@ -144,7 +129,7 @@ const WorkplaceSkills = () => {
             style={{ color: "#c80000" }}
           >
             skills.accaglobal.com
-          </a>
+          </a> */}
         </>
       ),
       alt: "Woman in a white shirt speaking about making a great first impression",
@@ -159,25 +144,13 @@ const WorkplaceSkills = () => {
       id: "video3",
       img: image3,
       title:
-        "A4 framework in action: collaborating across different viewpoints | ACCA workplace skills series",
+        "A4 framework in action: collaborating across different viewpoints",
       desc: (
         <>
           {"Workplace conversations often get stuck when priorities clash."}
           <br />
           <br />
           {"In this demonstration, we put the A4 framework to the test, showing how two colleagues navigate a challenging discussion about a client update."}
-          <br />
-          <br />
-          {"Build your workplace skills with ACCA "}
-          <a
-            href="https://skills.accaglobal.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline"
-            style={{ color: "#c80000" }}
-          >
-            skills.accaglobal.com
-          </a>
         </>
       ),
       alt: "Woman and man on split screen speaking about crafting a strong LinkedIn profile",
@@ -191,7 +164,7 @@ const WorkplaceSkills = () => {
     {
       id: "video4",
       img: image4,
-      title: "Learning across generations | ACCA workplace skills series",
+      title: "Learning across generations",
       desc: (
         <>
           {"We often assume that workplace learning flows in one direction."}
@@ -201,18 +174,6 @@ const WorkplaceSkills = () => {
           <br />
           <br />
           {"In this video, two finance professionals reflect on what they learned from one another – from simplifying complex client reports to navigating month-end stress with a fresh mindset."}
-          <br />
-          <br />
-          {"Build your workplace skills with ACCA "}
-          <a
-            href="https://skills.accaglobal.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline"
-            style={{ color: "#c80000" }}
-          >
-            skills.accaglobal.com
-          </a>
         </>
       ),
       alt: "Woman in a blue top speaking about dressing for interview success",
@@ -239,25 +200,13 @@ const WorkplaceSkills = () => {
       id: "m2-video1",
       img: image5,
       title:
-        "The ASK model: how to communicate for impact and clear decisions - Part 1 | ACCA workplace skills series",
+        "The ASK model: how to communicate for impact and clear decisions – Part 1",
       desc: (
         <>
           {"Explore practical ways to improve how you share updates, write emails and run meetings."}
           <br />
           <br />
           {"Learn how to identify your audience, adjust your message and choose the right medium using the ASK model."}
-          <br />
-          <br />
-          {"Build your workplace skills with ACCA "}
-          <a
-            href="https://skills.accaglobal.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline"
-            style={{ color: "#c80000" }}
-          >
-            skills.accaglobal.com
-          </a>
         </>
       ),
       alt: "Presenter speaking about writing clear workplace updates",
@@ -272,22 +221,10 @@ const WorkplaceSkills = () => {
       id: "m2-video2",
       img: image6,
       title:
-        "The ASK model: how to communicate for impact and clear decisions - Part 2 | ACCA workplace skills series",
+        "The ASK model: how to communicate for impact and clear decisions – Part 2",
       desc: (
         <>
           {"In this video, we share a simple structure (WWW framework) that you can use across updates, emails, meetings and presentations to stay clear."}
-          <br />
-          <br />
-          {"Build your workplace skills with ACCA "}
-          <a
-            href="https://skills.accaglobal.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline"
-            style={{ color: "#c80000" }}
-          >
-            skills.accaglobal.com
-          </a>
         </>
       ),
       alt: "Presenter speaking about writing professional emails",
@@ -302,25 +239,13 @@ const WorkplaceSkills = () => {
       id: "m2-video3",
       img: image7,
       title:
-        "Team talk - stories of clear communication | ACCA workplace skills series",
+        "Stories of clear communication",
       desc: (
         <>
           {"When we communicate with purpose and care, even small actions can make a meaningful impact."}
           <br />
           <br />
           {"In this video, five finance professionals from around the world share real-life moments where clear communication changed the outcome of their work."}
-          <br />
-          <br />
-          {"Build your workplace skills with ACCA "}
-          <a
-            href="https://skills.accaglobal.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline"
-            style={{ color: "#c80000" }}
-          >
-            skills.accaglobal.com
-          </a>
         </>
       ),
       alt: "Presenters speaking about presenting with confidence",
@@ -335,7 +260,7 @@ const WorkplaceSkills = () => {
       id: "m2-video4",
       img: image8,
       title:
-        "How to give and receive feedback effectively | ACCA workplace skills series",
+        "How to give and receive feedback effectively",
       desc: (
         <>
           {"In this video, we explore practical ways to master the two-way skill of feedback."}
@@ -345,18 +270,6 @@ const WorkplaceSkills = () => {
           <br />
           <br />
           {"We also show you how to actively receive feedback using a simple 'listen, confirm and act' routine, keeping conversations useful even when they are unstructured."}
-          <br />
-          <br />
-          {"Build your workplace skills with ACCA "}
-          <a
-            href="https://skills.accaglobal.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline"
-            style={{ color: "#c80000" }}
-          >
-            skills.accaglobal.com
-          </a>
         </>
       ),
       alt: "Presenter speaking about giving and receiving feedback",
@@ -371,7 +284,7 @@ const WorkplaceSkills = () => {
       id: "m2-video5",
       img: image9,
       title:
-        "Skills to grow finance careers beyond technical abilities | ACCA workplace skills series",
+        "Skills to grow finance careers beyond technical abilities",
       desc: (
         <>
           {"While accountants and finance professionals are trained to analyse data and trends, real growth happens when we pause to ask 'why'."}
@@ -380,19 +293,6 @@ const WorkplaceSkills = () => {
           {"Discover how to challenge assumptions, actively listen and embrace diverse viewpoints to reach stronger solutions."}
           <br />
           <br />
-          {"In this video, we give you the insights to master the 'ask, listen, build' approach, helping you make smarter decisions and build a healthier work culture."}
-          <br />
-          <br />
-          {"Build your workplace skills with ACCA "}
-          <a
-            href="https://skills.accaglobal.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline"
-            style={{ color: "#c80000" }}
-          >
-            skills.accaglobal.com
-          </a>
         </>
       ),
       alt: "Presenter speaking about giving and receiving feedback",
@@ -411,31 +311,13 @@ const WorkplaceSkills = () => {
       id: "m3-video1",
       img: image10,
       title:
-        "Confidential means confidential: protecting trust in small moments | ACCA workplace skills series",
+        "Confidentiality does not just break in big, obvious moments.",
       desc: (
         <>
-          {"Confidentiality does not just break in big, obvious moments."}
+          {"Most of the time, it slips through ordinary conversations, quick replies or when our guard is down."}
           <br />
           <br />
-          {"Most of the time, it slips through ordinary conversations, quick replies, or when our guard is down."}
-          <br />
-          <br />
-          {"Watch how protecting work-in-progress, internal materials, and client details safeguards trust and professional integrity."}
-          <br />
-          <br />
-          {"Discover how to keep work details within the right boundaries and stay a trusted professional."}
-          <br />
-          <br />
-          {"Build your workplace skills with ACCA "}
-          <a
-            href="https://skills.accaglobal.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline"
-            style={{ color: "#c80000" }}
-          >
-            skills.accaglobal.com
-          </a>
+          {"Watch how protecting work-in-progress, internal materials and client details safeguards trust and professional integrity."}
         </>
       ),
       alt: "Presenter speaking in Module 3 video 1",
@@ -450,28 +332,16 @@ const WorkplaceSkills = () => {
       id: "m3-video2",
       img: image11,
       title:
-        "The missed handover: protecting reputation and team trust | ACCA workplace skills series",
+        "The missed handover: protecting reputation and team trust",
       desc: (
         <>
           {"Problems grow fastest in the gaps."}
           <br />
           <br />
-          {"When someone goes quiet or leaves without a proper handover, the team is left guessing, pressure spreads, and reputation takes a hit."}
+          {"When someone goes quiet or leaves without a proper handover, the team is left guessing, pressure spreads and reputation takes a hit."}
           <br />
           <br />
           {"Watch how professional conduct and clear communication change the outcome when timelines are tight or transitions happen."}
-          <br />
-          <br />
-          {"Build your workplace skills with ACCA "}
-          <a
-            href="https://skills.accaglobal.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline"
-            style={{ color: "#c80000" }}
-          >
-            skills.accaglobal.com
-          </a>
         </>
       ),
       alt: "Presenters speaking in Module 3 video 2",
@@ -486,7 +356,7 @@ const WorkplaceSkills = () => {
       id: "m3-video3",
       img: image12,
       title:
-        "The mistake moment: course correction and keeping trust intact | ACCA workplace skills series",
+        "The mistake moment: course correction and keeping trust intact",
       desc: (
         <>
           {"Mistakes happen, but what you do next matters the most."}
@@ -496,21 +366,6 @@ const WorkplaceSkills = () => {
           <br />
           <br />
           {"Watch how transparency and ownership protect your professional reputation and keep trust intact."}
-          <br />
-          <br />
-          {/* {"Discover how to handle setbacks with confidence and stay a reliable professional."}
-          <br />
-          <br /> */}
-          {"Build your workplace skills with ACCA "}
-          <a
-            href="https://skills.accaglobal.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline"
-            style={{ color: "#c80000" }}
-          >
-            skills.accaglobal.com
-          </a>
         </>
       ),
       alt: "Presenter speaking in Module 3 video 3",
@@ -525,25 +380,13 @@ const WorkplaceSkills = () => {
       id: "m3-video4",
       img: image13,
       title:
-        "Belonging and inclusion at work: shaping a respectful culture at work | ACCA workplace skills series",
+        "Belonging and inclusion at work: shaping a respectful culture at work",
       desc: (
         <>
           {"Belonging is an essential part of professional conduct. It shapes how people contribute, collaborate and grow."}
           <br />
           <br />
-          {"Watch how everyday moments - from how team members are welcomed and heard to how credit is shared and context is given - decide whether a workplace feels fair and respectful."}
-          <br />
-          <br />
-          {"Build your workplace skills with ACCA "}
-          <a
-            href="https://skills.accaglobal.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline"
-            style={{ color: "#c80000" }}
-          >
-            skills.accaglobal.com
-          </a>
+          {"Watch how everyday moments – from how team members are welcomed and heard to how credit is shared and context is given – decide whether a workplace feels fair and respectful."}
         </>
       ),
       alt: "Presenters speaking in Module 3 video 4",
@@ -558,7 +401,7 @@ const WorkplaceSkills = () => {
       id: "m3-video5",
       img: image14,
       title:
-        "Finance forward: everyday choices at work | ACCA workplace skills series",
+        "Finance Forward: everyday choices at work",
       desc: (
         <>
           {"The quieter moments at work are often the ones that matter most."}
@@ -568,18 +411,6 @@ const WorkplaceSkills = () => {
           <br />
           <br />
           {"From handling sensitive information with care to maintaining commitment and building genuine connections, discover what true professionalism looks like behind the scenes."}
-          <br />
-          <br />
-          {"Build your workplace skills with ACCA "}
-          <a
-            href="https://skills.accaglobal.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline"
-            style={{ color: "#c80000" }}
-          >
-            skills.accaglobal.com
-          </a>
         </>
       ),
       alt: "Presenters speaking in Module 3 video 4",
@@ -599,7 +430,7 @@ const WorkplaceSkills = () => {
       title: "Cross generational collaboration in the workplace ",
       desc: (
         <>
-          {"How we work together shapes what we deliver. In this episode of Finance Forward, four finance professionals share insights on cross-generational collaboration. Learn to challenge assumptions, balance speed with judgement and build trust for impactful outcomes."}
+          {"How we work together shapes what we deliver. In this workplace skills series, finance and accounts professionals from across career stages share practical insights on cross-generational collaboration, challenging everyday assumptions, and balancing speed with judgement."}
           <br/>
           <br/>
           {"Watch how understanding diverse perspectives and applying the A4 (ask, align, and activate) framework help teams navigate complex discussions, build trust, and stay adaptable for what comes next."}
