@@ -244,7 +244,7 @@ const themes = [
 ];
 
 const FutureAdvance = () => {
-  const [activeTab, setActiveTab] = useState(tabs[2].id);
+  const [activeTab, setActiveTab] = useState(tabs[4].id);
   const [showPinkBox, setShowPinkBox] = useState(true);
   const [showContent, setShowContent] = useState(false);
 
