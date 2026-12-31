@@ -244,7 +244,7 @@ const themes = [
 ];
 
 const FutureAdvance = () => {
-  const [activeTab, setActiveTab] = useState(tabs[0].id);
+  const [activeTab, setActiveTab] = useState(tabs[2].id);
   const [showPinkBox, setShowPinkBox] = useState(true);
   const [showContent, setShowContent] = useState(false);
 
@@ -453,17 +453,17 @@ const FutureAdvance = () => {
 
             {/* Sidebar Mobile (breadcrumb) */}
             <div className="w-screen max-w-none col-span-2 space-y-0 sidebar-mobile display-side relative left-1/2 -translate-x-1/2 sm:static sm:w-full sm:max-w-full">
-              <div className="cursor-pointer block navigation">
+              <a href="" className="cursor-pointer block navigation">
                 <a href="/">
                   <span> Home /</span>
                 </a>{" "}
-                <a href="flashcards">
+                <a href="/acca-flashcards">
                   <span>ACCA PI Flashcards /</span>
                 </a>
                 <a href="#">
                   <span style={{ fontWeight: "600" }}> Future Skills</span>
                 </a>
-              </div>
+              </a>
             </div>
 
             {/* Page Content */}
@@ -510,11 +510,11 @@ const FutureAdvance = () => {
               {/* Tab Content - Title & Description */}
               {activeContent && (
                 <div className="space-y-6">
-                  <h2 className="text-[40px] font-bold leading-[50px] mb-0 -mt-[15px]">
+                  <h2 className="text-[30px] sm:text-[40px] font-bold leading-[36px] sm:leading-[50px] mb-0 -mt-[15px]">
                     {activeContent.title.replace(/\?$/, "")}
                     <span style={{ color: "#C80000" }}>?</span>
                   </h2>
-                  <div className="text-[18px] leading-[22px] mt-[20px]">{activeContent.description}</div>
+                  <div className="text-[14px] sm:text-[18px] leading-[18px] sm:leading-[22px] mt-[20px]">{activeContent.description}</div>
                 </div>
               )}
 

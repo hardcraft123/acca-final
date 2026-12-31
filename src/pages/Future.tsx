@@ -654,7 +654,7 @@ const future = () => {
                 <a href="/">
                   <span> Home /</span>
                 </a>{" "}
-                <a href="flashcards">
+                <a href="/acca-flashcards">
                   <span>ACCA PI Flashcards /</span>
                 </a>
                 <a href="#">
