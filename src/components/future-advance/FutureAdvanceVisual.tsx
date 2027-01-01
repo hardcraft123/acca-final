@@ -3,11 +3,12 @@ import DriversOfFutureCareers from "./DriversOfFutureCareers";
 import TypesOfFutureCareers from "./TypesOfFutureCareers";
 import SkillsForFutureCareers from "./SkillsForFutureCareers";
 import ThreePhaseProcess from "./ThreePhaseProcess";
+import AiUpskillingChart from "./AiUpskillingChart";
 
 // Visual for each Future Skills (Advance) tab, keyed by tab id.
-// Add the remaining tabs' visuals here as they are built.
 const visuals: Record<string, ComponentType> = {
   "Future of AI in finance": DriversOfFutureCareers,
+  "AI skills in demand": AiUpskillingChart,
   "Roles in Demand": TypesOfFutureCareers,
   "Changing job roles": ThreePhaseProcess,
   "AI controls": SkillsForFutureCareers,

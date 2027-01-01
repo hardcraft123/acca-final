@@ -519,8 +519,7 @@ const FutureAdvance = () => {
                     href="#"
                     target="_blank"
                     rel="noopener noreferrer"
-                    style={{ fontSize: "15px" }}
-                    className="text-red-600 hover:text-red-700 font-medium text-sm transition-colors duration-200"
+                    className="text-red-600 hover:text-red-700 font-medium text-[12px] sm:text-sm transition-colors duration-200"
                   >
                     Click here to learn more
                   </a>
@@ -550,8 +549,7 @@ const FutureAdvance = () => {
                     href="#"
                     target="_blank"
                     rel="noopener noreferrer"
-                    style={{ fontSize: "15px" }}
-                    className="text-red-600 hover:text-red-700 font-medium text-sm transition-colors duration-200"
+                    className="text-red-600 hover:text-red-700 font-medium text-[12px] sm:text-sm transition-colors duration-200"
                   >
                     Download Flashcard
                   </a>
