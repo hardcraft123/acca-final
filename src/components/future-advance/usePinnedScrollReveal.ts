@@ -142,7 +142,7 @@ const usePinnedScrollReveal = (
     itemsRef.current[index] = el;
   };
 
-  return { containerRef, itemRef, visibleCount, wrapperProps, stickyProps };
+  return { containerRef, itemRef, visibleCount, wrapperProps, stickyProps, isMobile };
 };
 
 export default usePinnedScrollReveal;
