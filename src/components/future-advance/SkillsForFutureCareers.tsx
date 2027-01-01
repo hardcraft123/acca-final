@@ -1,20 +1,18 @@
 import type { ReactNode } from "react";
-import {
-  Leaf,
-  Landmark,
-  TrendingUp,
-  PieChart,
-  Laptop,
-  Calculator,
-  Lightbulb,
-  Megaphone,
-  MessagesSquare,
-  Target,
-  HandHeart,
-  RefreshCw,
-  MoveHorizontal,
-} from "lucide-react";
+import { MoveHorizontal } from "lucide-react";
 import usePinnedScrollReveal from "./usePinnedScrollReveal";
+import aicontrols1 from "../../assets/icons/aicontrols1.svg";
+import aicontrols2 from "../../assets/icons/aicontrols2.svg";
+import aicontrols3 from "../../assets/icons/aicontrols3.svg";
+import aicontrols4 from "../../assets/icons/aicontrols4.svg";
+import aicontrols5 from "../../assets/icons/aicontrols5.svg";
+import aicontrols6 from "../../assets/icons/aicontrols6.svg";
+import aicontrols7 from "../../assets/icons/aicontrols7.svg";
+import aicontrols8 from "../../assets/icons/aicontrols8.svg";
+import aicontrols9 from "../../assets/icons/aicontrols9.svg";
+import aicontrols10 from "../../assets/icons/aicontrols10.svg";
+import aicontrols11 from "../../assets/icons/aicontrols11.svg";
+import aicontrols12 from "../../assets/icons/aicontrols12.svg";
 
 const PINK = "#E50068";
 const MAROON = "#A8043F";
@@ -38,9 +36,9 @@ const groups: SkillGroup[] = [
     headerColor: PINK,
     iconColor: PINK,
     skills: [
-      { label: "Sustainability", icon: <Leaf /> },
-      { label: <>Treasury and capital management</>, icon: <Landmark /> },
-      { label: <>Planning and forecasting</>, icon: <TrendingUp /> },
+      { label: "Sustainability", icon: <img src={aicontrols1} alt="" /> },
+      { label: <>Treasury and capital management</>, icon: <img src={aicontrols2} alt="" /> },
+      { label: <>Planning and forecasting</>, icon: <img src={aicontrols3} alt="" /> },
     ],
   },
   {
@@ -48,9 +46,9 @@ const groups: SkillGroup[] = [
     headerColor: MAROON,
     iconColor: MAROON,
     skills: [
-      { label: <>Data analysis and insight</>, icon: <PieChart /> },
-      { label: <>Technology competence</>, icon: <Laptop /> },
-      { label: <>Accountancy and finance</>, icon: <Calculator /> },
+      { label: <>Data analysis and insight</>, icon: <img src={aicontrols4} alt="" /> },
+      { label: <>Technology competence</>, icon: <img src={aicontrols5} alt="" /> },
+      { label: <>Accountancy and finance</>, icon: <img src={aicontrols6} alt="" /> },
     ],
   },
   {
@@ -60,12 +58,12 @@ const groups: SkillGroup[] = [
     twoColumns: true,
     // Row by row: left column, then right column
     skills: [
-      { label: "Curiosity", icon: <Lightbulb /> },
-      { label: <>Communication and storytelling</>, icon: <Megaphone /> },
-      { label: "Collaboration", icon: <MessagesSquare /> },
-      { label: <>Strategy, business and entrepreneur</>, icon: <Target /> },
-      { label: "Empathy", icon: <HandHeart /> },
-      { label: <>Resilience and agility</>, icon: <RefreshCw /> },
+      { label: "Curiosity", icon: <img src={aicontrols7} alt="" /> },
+      { label: <>Communication and storytelling</>, icon: <img src={aicontrols10} alt="" /> },
+      { label: "Collaboration", icon: <img src={aicontrols8} alt="" /> },
+      { label: <>Strategy, business and entrepreneur</>, icon: <img src={aicontrols11} alt="" /> },
+      { label: "Empathy", icon: <img src={aicontrols9} alt="" /> },
+      { label: <>Resilience and agility</>, icon: <img src={aicontrols12} alt="" /> },
     ],
   },
 ];
@@ -128,7 +126,7 @@ const SkillsForFutureCareers = () => {
                       <li key={skillIndex} className="flex items-center gap-3">
                         <span
                           aria-hidden="true"
-                          className="flex shrink-0 items-center justify-center w-9 h-9 xl:w-10 xl:h-10 rounded-md text-white [&>svg]:w-[55%] [&>svg]:h-[55%] [&>svg]:stroke-[1.75]"
+                          className="flex shrink-0 items-center justify-center w-9 h-9 xl:w-10 xl:h-10 rounded-md text-white [&>svg]:w-[55%] [&>svg]:h-[55%] [&>svg]:stroke-[1.75] [&>img]:w-[55%] [&>img]:h-[55%] [&>img]:object-contain"
                           style={{ backgroundColor: group.iconColor }}
                         >
                           {skill.icon}

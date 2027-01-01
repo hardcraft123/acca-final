@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
-import { FiSearch, FiMapPin, FiSettings } from "react-icons/fi";
 import Header from "@/components/ui/Header";
 import Footer from "@/components/ui/Footer";
 import SEO from "@/components/SEO";
@@ -10,10 +9,12 @@ import VideoSection from "@/components/future-advance/VideoSection";
 import futureskillsbanner from "../assets/image/futureskillsbanner.png";
 import theme3 from "../assets/image/theme3.png";
 import theme1 from "../assets/image/theme1.png";
-import bulb from "../assets/image/bulb.png";
-import person from "../assets/image/person.png";
 import backtohome from "../assets/image/backtohome.png";
 import FutureAdvanceTab1 from "../assets/icons/FutureAdvanceTab1.svg";
+import FutureAdvanceTab2 from "../assets/icons/FutureAdvanceTab2.svg";
+import FutureAdvanceTab3 from "../assets/icons/FutureAdvanceTab3.svg";
+import FutureAdvanceTab4 from "../assets/icons/FutureAdvanceTab4.svg";
+import FutureAdvanceTab5 from "../assets/icons/FutureAdvanceTab5.svg";
 
 const levels = [
   { path: "/future-skills", label: "Beginner" },
@@ -98,22 +99,14 @@ const futureCareerPath = [
 const tabs = [
   {
     id: "Future of AI in finance",
-    // icon: <FiSearch className="text-red-500" />,
-    icon: <img src={FutureAdvanceTab1} width={17} height={22}/>,
+    icon: <img src={FutureAdvanceTab1} alt="" className="w-5 h-5 object-contain" />,
     title: "What are the drivers of future careers ?",
     description:
       "By 2035, how we work, when we work, where we work, and the nature of the work itself will all change. Technological advances, climate change, and demographic shifts are reshaping roles and careers.",
   },
   {
     id: "AI skills in demand",
-    icon: (
-      <img
-        src={bulb}
-        alt=""
-        className="object-contain why-buttons"
-        style={{ width: "12px" }}
-      />
-    ),
+    icon: <img src={FutureAdvanceTab2} alt="" className="w-5 h-5 object-contain" />,
     title: "Why do professionals need to prioritise AI skills now ?",
     description: (<>
       {"AI adoption in accountancy and finance is now well established."}
@@ -130,9 +123,7 @@ const tabs = [
   },
   {
     id: "Roles in Demand",
-    icon: (
-      <img src={person} alt="" className="object-contain" style={{ width: "15px" }} />
-    ),
+    icon: <img src={FutureAdvanceTab3} alt="" className="w-5 h-5 object-contain" />,
     title: "Who takes on the different types of future careers ?",
     description: (<>
       {"Future careers in accountancy and finance are moving away from rigid, linear paths and into four broad types of future careers, each shaped by a different way of creating value, not a fixed job title."}
@@ -160,7 +151,7 @@ const tabs = [
   },
   {
     id: "Changing job roles",
-    icon: <FiMapPin className="text-red-500" />,
+    icon: <img src={FutureAdvanceTab4} alt="" className="w-5 h-5 object-contain" />,
     title: "Where does communications and storytelling fit into future-ready skillsets ?",
     description: (<>
       {"In the future of work, an insight alone will not be enough. How it is communicated becomes the real differentiator."}
@@ -191,7 +182,7 @@ const tabs = [
   },
   {
     id: "AI controls",
-    icon: <FiSettings className="text-red-500" />,
+    icon: <img src={FutureAdvanceTab5} alt="" className="w-5 h-5 object-contain" />,
     title: "How can professionals build the future skills needed to succeed in their careers ?",
     description: (<>
       {"For progression in future career paths, one needs to build future skills in the right way:"}
@@ -244,7 +235,7 @@ const themes = [
 ];
 
 const FutureAdvance = () => {
-  const [activeTab, setActiveTab] = useState(tabs[3].id);
+  const [activeTab, setActiveTab] = useState(tabs[0].id);
   const [showPinkBox, setShowPinkBox] = useState(true);
   const [showContent, setShowContent] = useState(false);
 

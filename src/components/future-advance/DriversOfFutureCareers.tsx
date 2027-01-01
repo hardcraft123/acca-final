@@ -1,27 +1,25 @@
 import type { ReactNode } from "react";
 import usePinnedScrollReveal from "./usePinnedScrollReveal";
-import {
-  Briefcase,
-  MessagesSquare,
-  User,
-  Sprout,
-  Cpu,
-  BarChart3,
-  RefreshCw,
-  Globe,
-} from "lucide-react";
+import finance1 from "../../assets/icons/finance1.svg";
+import finance2 from "../../assets/icons/finance2.svg";
+import finance3 from "../../assets/icons/finance3.svg";
+import finance4 from "../../assets/icons/finance4.svg";
+import finance5 from "../../assets/icons/finance5.svg";
+import finance6 from "../../assets/icons/finance6.svg";
+import finance7 from "../../assets/icons/finance7.svg";
+import finance8 from "../../assets/icons/finance8.svg";
 
 // Placeholder icons: replace with the original SVGs later.
 // Order is clockwise, starting from the top.
 const drivers: { label: ReactNode; icon: ReactNode }[] = [
-  { label: <>Role of<br />professions</>, icon: <Briefcase /> },
-  { label: <>Societal<br />expectations</>, icon: <MessagesSquare /> },
-  { label: <>Personal<br />expectations</>, icon: <User /> },
-  { label: <>Sustainable<br />world</>, icon: <Sprout /> },
-  { label: "Technology", icon: <Cpu /> },
-  { label: "Demographics", icon: <BarChart3 /> },
-  { label: <>Enforced<br />changes</>, icon: <RefreshCw /> },
-  { label: <>Geopolitics<br />and economics</>, icon: <Globe /> },
+  { label: <>Role of<br />professions</>, icon: <img src={finance1} alt="" /> },
+  { label: <>Societal<br />expectations</>, icon: <img src={finance2} alt="" /> },
+  { label: <>Personal<br />expectations</>, icon: <img src={finance3} alt="" /> },
+  { label: <>Sustainable<br />world</>, icon: <img src={finance4} alt="" /> },
+  { label: "Technology", icon: <img src={finance5} alt="" /> },
+  { label: "Demographics", icon: <img src={finance6} alt="" /> },
+  { label: <>Enforced<br />changes</>, icon: <img src={finance7} alt="" /> },
+  { label: <>Geopolitics<br />and economics</>, icon: <img src={finance8} alt="" /> },
 ];
 
 const RING_RADIUS = 37; // % of the container, measured from its center
@@ -90,7 +88,7 @@ const DriversOfFutureCareers = () => {
               translate: "-50% -50%",
             }}
           >
-            <span className="mb-[0.4em] [&>svg]:w-[1.4em] [&>svg]:h-[1.4em] [&>svg]:stroke-[1.5]" style={{ color: "#fff", fontSize: "clamp(9px, 2.8cqw, 16px)" }}>
+            <span className="mb-[0.4em] [&>svg]:w-[1.4em] [&>svg]:h-[1.4em] [&>svg]:stroke-[1.5] [&>img]:w-[1.4em] [&>img]:h-[1.4em] [&>img]:object-contain" style={{ color: "#fff", fontSize: "clamp(9px, 2.8cqw, 16px)" }}>
               {driver.icon}
             </span>
             <span
